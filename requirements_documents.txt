@@ -1,0 +1,7 @@
+python-docx
+reportlab
+pillow
+lxml
+pypdf
+numpy==2.3.5
+matplotlib==3.11.2
